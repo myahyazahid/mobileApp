@@ -1,0 +1,8 @@
+<resources>
+    <string name="judul">Aplikasi CRUD Aplikasi</string>
+    <string name="kode">AndroidSqlite</string>
+    <string name="nama_plg">AndroidSqlite</string>
+    <string name="no_tlp">AndroidSqlite</string>
+    <string name="app_name">AndroidSqlite</string>
+
+</resources>

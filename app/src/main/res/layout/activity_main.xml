@@ -53,7 +53,7 @@
         app:layout_constraintTop_toBottomOf="@+id/textView" />
 
     <EditText
-        android:id="@+id/editTextText2"
+        android:id="@+id/edTextKode"
         android:layout_width="wrap_content"
         android:layout_height="48dp"
         android:ems="10"
@@ -61,9 +61,8 @@
         android:inputType="text"
         android:textColor="#FB0B0202"
         android:textColorHint="#48121111"
-        android:visibility="visible"
         app:layout_constraintBottom_toTopOf="@+id/textView4"
-        app:layout_constraintEnd_toEndOf="@+id/editTextText3"
+        app:layout_constraintEnd_toEndOf="@+id/edTextNama"
         app:layout_constraintHorizontal_bias="1.0"
         app:layout_constraintStart_toEndOf="@+id/textView2"
         app:layout_constraintStart_toStartOf="parent"
@@ -71,22 +70,22 @@
         app:layout_constraintVertical_bias="0.562" />
 
     <EditText
-        android:id="@+id/editTextText3"
+        android:id="@+id/edTextNama"
         android:layout_width="wrap_content"
         android:layout_height="48dp"
         android:ems="10"
         android:hint="Masukan Nama"
         android:inputType="text"
         android:textColor="#FB161515"
-        app:layout_constraintBottom_toTopOf="@+id/editTextText4"
+        app:layout_constraintBottom_toTopOf="@+id/edTextPhone"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintHorizontal_bias="0.728"
         app:layout_constraintStart_toEndOf="@+id/textView4"
-        app:layout_constraintTop_toBottomOf="@+id/editTextText2"
+        app:layout_constraintTop_toBottomOf="@+id/edTextKode"
         app:layout_constraintVertical_bias="0.114" />
 
     <EditText
-        android:id="@+id/editTextText4"
+        android:id="@+id/edTextPhone"
         android:layout_width="wrap_content"
         android:layout_height="48dp"
         android:ems="10"
@@ -94,15 +93,15 @@
         android:inputType="text"
         android:textColor="#000000"
         app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintEnd_toEndOf="@+id/editTextText2"
+        app:layout_constraintEnd_toEndOf="@+id/edTextKode"
         app:layout_constraintHorizontal_bias="1.0"
         app:layout_constraintStart_toEndOf="@+id/textView5"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/editTextText2"
+        app:layout_constraintTop_toBottomOf="@+id/edTextKode"
         app:layout_constraintVertical_bias="0.113" />
 
     <Button
-        android:id="@+id/button2"
+        android:id="@+id/btnBaru"
         android:layout_width="78dp"
         android:layout_height="62dp"
         android:text="Baru"
@@ -110,11 +109,11 @@
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintHorizontal_bias="0.048"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/editTextText4"
+        app:layout_constraintTop_toBottomOf="@+id/edTextPhone"
         app:layout_constraintVertical_bias="0.095" />
 
     <Button
-        android:id="@+id/button3"
+        android:id="@+id/btnSimpan"
         android:layout_width="98dp"
         android:layout_height="64dp"
         android:text="Simpan"
@@ -122,11 +121,11 @@
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintHorizontal_bias="0.322"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/editTextText4"
+        app:layout_constraintTop_toBottomOf="@+id/edTextPhone"
         app:layout_constraintVertical_bias="0.095" />
 
     <Button
-        android:id="@+id/button4"
+        android:id="@+id/btnUbah"
         android:layout_width="86dp"
         android:layout_height="63dp"
         android:text="Ubah"
@@ -134,11 +133,11 @@
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintHorizontal_bias="0.64"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/editTextText4"
+        app:layout_constraintTop_toBottomOf="@+id/edTextPhone"
         app:layout_constraintVertical_bias="0.095" />
 
     <Button
-        android:id="@+id/button5"
+        android:id="@+id/btnHapus"
         android:layout_width="94dp"
         android:layout_height="64dp"
         android:text="hapus"
@@ -146,19 +145,61 @@
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintHorizontal_bias="0.952"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/editTextText4"
+        app:layout_constraintTop_toBottomOf="@+id/edTextPhone"
         app:layout_constraintVertical_bias="0.095" />
 
-    <FrameLayout
-        android:layout_width="409dp"
-        android:layout_height="366dp"
+    <TableLayout
+        android:id="@+id/table_data"
+        android:layout_width="335dp"
+        android:layout_height="400dp"
+        android:layout_marginStart="40dp"
+        android:layout_marginTop="362dp"
+        android:layout_marginBottom="3dp"
+        android:stretchColumns="*"
         app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.5"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/button3"
-        app:layout_constraintVertical_bias="0.5">
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="1.0">
 
-    </FrameLayout>
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="49dp"
+            tools:layout_editor_absoluteX="-87dp"
+            tools:layout_editor_absoluteY="361dp">
+
+            <TextView
+                android:id="@+id/textView7"
+                android:layout_weight="1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Kode" />
+
+            <TextView
+                android:id="@+id/textView6"
+                android:layout_weight="1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Nama" />
+
+            <TextView
+                android:id="@+id/textView3"
+                android:layout_weight="0"
+                android:layout_width="77dp"
+                android:layout_height="wrap_content"
+                android:text="No Telpon" />
+        </TableRow>
+
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+    </TableLayout>
 
 </androidx.constraintlayout.widget.ConstraintLayout>
